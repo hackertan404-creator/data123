@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" type="text/css" href="../static/login.css"/>
+    <script src="../static/login.js"  defer></script>
+
+
+
+
+</head>
+
+
+
+
+<body>
+
+//登陆代码
+    <div id="login">
+        <h1>谭WEB</h1>
+
+        <form action="" method="post">
+            {%csrf_token%}
+            <input type="text" required="required" placeholder="用户名" value="{{name}}" name="name">
+            <input type="password" required="required" placeholder="密码" value="{{password}}"  name="password">
+            <button class="but" type="submit"  value="登录">登录</button>
+
+            <h1>{{err}} </h1>
+
+        </form>
+    </div>
+
+<canvas id="stars"></canvas>
+</body>
+</html>
+
+

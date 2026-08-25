@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>聊天室</title>
+    <link rel="stylesheet" type="text/css"    href="../static/liaotian.css">
+</head>
+<body>
+    <div class="header">聊天室</div>
+    
+    <div class="chat-container">
+                    <!-- 这里放入聊天内容 -->
+                    
+            <div>
+                {% for i in data_list %}
+                    <p>{{i.txt}}</p>
+                {% endfor %}
+           </div>
+    </div>
+    
+    <div class="divider"></div>
+    
+    <div class="input-area">
+        <input type="text" class="input-message" placeholder="输入消息" value='' name="da">
+    </div>
+    
+
+    <div class="layui-input-block">
+
+        <button class="layui-btn" id="1" lay-submit lay-filter="formDemo">发送</button>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小猪猪的个人主页</title>
+     <link rel="stylesheet" type="text/css" href="../static/img-css.css"/>
+
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <nav class="top-nav">
+        <a href="#">个人首页</a>
+        <a href="#">生活瞬间</a>
+        <a href="#">学习记录</a>
+        <a href="#">学校生活</a>
+        <a href="#">规划人生</a>
+        <a href="#">旅行打卡</a>
+        <a href="#">访客留言</a>
+    </nav>
+    
+    <!-- 个人信息区域 -->
+    <div class="profile">
+        <h1>小猪猪</h1>
+        <p>没有什么是一顿饭解决不了的</p>
+        <div class="profile-info">
+            <span>男</span>
+            <span>20岁</span>
+            <span>狮子座</span>
+        </div>
+    </div>
+    
+    <!-- 主要内容区域 -->
+    <div class="container">
+        <!-- 侧边栏导航 -->
+        <aside class="sidebar">
+            <nav class="sidebar-nav">
+                <a href="#">个人首页</a>
+                <a href="#">生活瞬间</a>
+                <a href="#">学习记录</a>
+                <a href="#">学校生活</a>
+                <a href="#">规划人生</a>
+                <a href="#">旅行打卡</a>
+                <a href="#">访客留言</a>
+            </nav>
+        </aside>
+        
+        <!-- 内容区域 -->
+        <main class="content">
+            <div class="breadcrumb">
+                <a href="#">个人首页</a> &gt;
+                <a href="#">生活瞬间</a>
+            </div>
+  
+            
+            <div class="gallery">
+                {% for i in img_list %}
+                   <img width="200px" height="200px" src= "../static/img/{{i.name}}" alt="加载">
+                {% endfor %}
+
+            </div>
+        </main>
+    </div>
+</body>
+</html>
+
+
+
+
+
+
+
+
